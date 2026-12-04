@@ -1,0 +1,13 @@
+{
+  "_comment": "E2E checkout test data. Prices here are the EXPECTED catalogue prices (independent oracle) - the test checks the app shows the same values. taxRate 0.08 = 8% tax.",
+  "user": { "username": "standard_user", "password": "secret_sauce" },
+  "productsToAdd": [
+    { "name": "Sauce Labs Backpack", "price": 29.99 },
+    { "name": "Sauce Labs Bike Light", "price": 9.99 },
+    { "name": "Sauce Labs Bolt T-Shirt", "price": 15.99 }
+  ],
+  "productToRemove": "Sauce Labs Bike Light",
+  "customer": { "firstName": "John", "lastName": "Doe", "postalCode": "560001" },
+  "taxRate": 0.08,
+  "successHeader": "Thank you for your order!"
+}

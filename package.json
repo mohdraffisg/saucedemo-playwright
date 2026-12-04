@@ -1,0 +1,23 @@
+{
+  "name": "saucedemo-playwright",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript E2E automation for https://www.saucedemo.com (POM, fixtures, data-driven tests)",
+  "private": true,
+  "scripts": {
+    "test": "playwright test --project=chrome",
+    "test:smoke": "playwright test --grep @Smoke --project=chrome",
+    "test:login": "playwright test --grep @Login --project=chrome",
+    "test:e2e": "playwright test --grep @E2E --project=chrome",
+    "test:headed": "playwright test --headed --project=chrome",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:all-browsers": "playwright test",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}

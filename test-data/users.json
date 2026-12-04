@@ -1,0 +1,83 @@
+{
+  "_comment": "Login test data. One row = one generated test. expected 'success' = user lands on Products page; 'error' = user stays on login page and sees errorMessage. Error texts must match the app exactly - re-verify them if the site changes. Optional timeoutMs = longer wait for a slow user (default 5000).",
+  "validUsers": [
+    {
+      "id": "L-01",
+      "description": "standard user logs in",
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "expected": "success"
+    },
+    {
+      "id": "L-03",
+      "description": "problem user logs in",
+      "username": "problem_user",
+      "password": "secret_sauce",
+      "expected": "success"
+    },
+    {
+      "id": "L-04",
+      "description": "performance glitch user logs in (slow)",
+      "username": "performance_glitch_user",
+      "password": "secret_sauce",
+      "expected": "success",
+      "timeoutMs": 15000
+    },
+    {
+      "id": "L-05",
+      "description": "error user logs in",
+      "username": "error_user",
+      "password": "secret_sauce",
+      "expected": "success"
+    },
+    {
+      "id": "L-06",
+      "description": "visual user logs in",
+      "username": "visual_user",
+      "password": "secret_sauce",
+      "expected": "success"
+    }
+  ],
+  "invalidUsers": [
+    {
+      "id": "L-02",
+      "description": "locked out user is blocked",
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "expected": "error",
+      "errorMessage": "Epic sadface: Sorry, this user has been locked out."
+    },
+    {
+      "id": "L-07",
+      "description": "valid user with wrong password",
+      "username": "standard_user",
+      "password": "wrong_password",
+      "expected": "error",
+      "errorMessage": "Epic sadface: Username and password do not match any user in this service"
+    },
+    {
+      "id": "L-08",
+      "description": "unknown username",
+      "username": "unknown_user",
+      "password": "secret_sauce",
+      "expected": "error",
+      "errorMessage": "Epic sadface: Username and password do not match any user in this service"
+    },
+    {
+      "id": "L-09",
+      "description": "empty username",
+      "username": "",
+      "password": "secret_sauce",
+      "expected": "error",
+      "errorMessage": "Epic sadface: Username is required"
+    },
+    {
+      "id": "L-10",
+      "description": "empty password",
+      "username": "standard_user",
+      "password": "",
+      "expected": "error",
+      "errorMessage": "Epic sadface: Password is required"
+    }
+  ]
+}
