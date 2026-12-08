@@ -34,7 +34,7 @@ export default defineConfig({
 
     // getByTestId() looks for the data-test attribute used by SauceDemo
     testIdAttribute: 'data-test',
-    headless: false,
+    headless: true,
     // Keep screenshot, video and trace only when a test fails
     screenshot: 'only-on-failure',
     video: 'retain-on-failure',

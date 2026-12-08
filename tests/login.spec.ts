@@ -16,7 +16,7 @@
 import { test, expect } from '../fixtures/test-fixtures';
 import usersData from '../test-data/users.json';
 
-const { validUsers, invalidUsers } = usersData;
+const { validUsers, invalidUsers, errorBackgroundColor } = usersData;
 
 // Tags shared by every login test, defined once and reused below.
 const LOGIN_TAGS = ['@Smoke', '@Login'];
