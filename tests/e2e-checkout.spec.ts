@@ -32,7 +32,7 @@ test.describe('E2E checkout', { tag: ['@Smoke', '@E2E'] }, () => {
   }) => {
     // Names of all 3 products, and the 2 left after removing one.
     const addedNames: string[] = data.productsToAdd.map((p) => p.name);
-    const remainingProducts: string[] = data.productsToAdd.filter((p) => p.name !== data.productToRemove);
+    const remainingProducts = data.productsToAdd.filter((p) => p.name !== data.productToRemove);
     const remainingNames = remainingProducts.map((p) => p.name);
 
     // Expected money values, calculated independently of the app.
