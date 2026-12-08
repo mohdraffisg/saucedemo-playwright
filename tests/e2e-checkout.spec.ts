@@ -31,7 +31,7 @@ test.describe('E2E checkout', { tag: ['@Smoke', '@E2E'] }, () => {
     checkoutCompletePage,
   }) => {
     // Names of all 3 products, and the 2 left after removing one.
-    const addedNames = data.productsToAdd.map((p) => p.name);
+    const addedNames: string[] = data.productsToAdd.map((p) => p.name);
     const remainingProducts = data.productsToAdd.filter((p) => p.name !== data.productToRemove);
     const remainingNames = remainingProducts.map((p) => p.name);
 
